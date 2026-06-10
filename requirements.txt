@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+streamlit
+joblib
+beautifulsoup4
+
+#install
+# python3.11 -m pip install -r requirements.txt
